@@ -1,0 +1,9 @@
+classpath:C:\Users\LOQ\.m2\repository\org\springframework\spring-context\7.1.0\spring-context-7.1.0.jar	1409159:1796218669655
+classpath:C:\Users\LOQ\.m2\repository\org\springframework\spring-aop\7.1.0\spring-aop-7.1.0.jar	429580:1796218670409
+classpath:C:\Users\LOQ\.m2\repository\org\springframework\spring-beans\7.1.0\spring-beans-7.1.0.jar	951681:1796218671108
+classpath:C:\Users\LOQ\.m2\repository\org\springframework\spring-core\7.1.0\spring-core-7.1.0.jar	2076285:1796218670836
+classpath:C:\Users\LOQ\.m2\repository\commons-logging\commons-logging\1.3.5\commons-logging-1.3.5.jar	73737:1796218669870
+classpath:C:\Users\LOQ\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar	3064:1792056307447
+classpath:C:\Users\LOQ\.m2\repository\org\springframework\spring-expression\7.1.0\spring-expression-7.1.0.jar	332838:1796218670364
+classpath:C:\Users\LOQ\.m2\repository\io\micrometer\micrometer-observation\1.18.0\micrometer-observation-1.18.0.jar	83848:1796218670187
+classpath:C:\Users\LOQ\.m2\repository\io\micrometer\micrometer-commons\1.18.0\micrometer-commons-1.18.0.jar	51335:1796218670418
